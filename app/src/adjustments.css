@@ -53,3 +53,171 @@
     object-position: 66% 40%;
   }
 }
+
+/* Project cards: screenshots, awards and notes. */
+.project-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.project-medium.is-dark {
+  background: var(--ink);
+  color: white;
+}
+
+.project-medium:not(.is-dark) .project-kicker {
+  color: var(--blue);
+}
+
+.project-medium.goldcoast { border-color: var(--yellow); }
+.project-medium.ripple { border-color: #39c2e4; }
+.project-medium.flexgrid { border-color: var(--blue); }
+
+.project-body > .project-award {
+  width: fit-content;
+  margin: 0 0 14px;
+  padding: 7px 10px;
+  background: var(--yellow);
+  color: var(--ink);
+  font: 500 0.74rem/1.4 'DM Mono', monospace;
+}
+
+.project-body > .project-note {
+  margin: 18px 0 0;
+  font-size: 0.82rem;
+  opacity: 0.75;
+}
+
+/* Hackathon wins */
+.wins {
+  padding-inline: max(24px, calc((100vw - 1432px) / 2));
+  background: var(--yellow);
+}
+
+.wins .section-heading {
+  grid-template-columns: 1fr 0.8fr;
+}
+
+.wins .section-heading h2 {
+  color: var(--ink);
+}
+
+.wins-list {
+  margin: 0 0 48px;
+  padding: 0;
+  border-top: 1px solid var(--ink);
+  list-style: none;
+}
+
+.wins-list li {
+  display: grid;
+  grid-template-columns: 1.2fr 1.2fr 1fr;
+  gap: 28px;
+  align-items: baseline;
+  padding: 22px 8px;
+  border-bottom: 1px solid var(--ink);
+}
+
+.wins-list h3 {
+  margin: 0;
+  font-size: 1.5rem;
+  line-height: 1.15;
+}
+
+.wins-list p {
+  margin: 0;
+  line-height: 1.45;
+}
+
+.wins-project {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.wins-project span {
+  font: 500 0.78rem/1.8 'DM Mono', monospace;
+  white-space: nowrap;
+}
+
+.wins-photos {
+  display: grid;
+  grid-template-columns: 1.9fr 1fr 1fr;
+  gap: 18px;
+}
+
+.wins-photos figure {
+  margin: 0;
+}
+
+.wins-photos img {
+  width: 100%;
+  height: 460px;
+  object-fit: cover;
+  object-position: 50% 30%;
+}
+
+.wins-photos figcaption {
+  margin-top: 8px;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 900px) {
+  .wins {
+    padding-inline: 20px;
+  }
+
+  .wins .section-heading {
+    grid-template-columns: 1fr;
+  }
+
+  .wins-list li {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+
+  .wins-photos {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .wins-photos figure:first-child {
+    grid-column: 1 / -1;
+  }
+
+  .wins-photos img {
+    height: 380px;
+  }
+}
+
+@media (max-width: 560px) {
+  .wins-photos {
+    grid-template-columns: 1fr;
+  }
+
+  .wins-photos img,
+  .wins-photos figure:first-child img {
+    height: auto;
+  }
+}
+
+/* Keep the video at its column width so tall copy can't stretch it. */
+.project-feature {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+}
+
+.project-feature > .project-media {
+  align-self: center;
+  width: 100%;
+}
+
+.project-medium .project-body ul {
+  margin-top: 12px;
+}
+
+@media (max-width: 900px) {
+  .project-feature {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

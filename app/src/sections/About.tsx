@@ -5,7 +5,7 @@ export default function About() {
     <section id="about" className="about section-frame content-section">
       <div className="about-title"><span>About</span><h2>Researcher,<br />builder,<br /><em>curious person.</em></h2></div>
       <div className="about-copy">
-        <p className="lead">I'm a Computer Science Master's student at USC, currently working as a Research Assistant in the Viterbi School of Engineering. My work sits at the intersection of AI research and practical engineering—building systems that are both intelligent and impactful.</p>
+        <p className="lead">I'm an AI researcher and engineer with a Master's in Computer Science from USC, where I now work as a Research Assistant in the Viterbi School of Engineering. My work sits at the intersection of AI research and practical engineering—building systems that are both intelligent and impactful.</p>
         <p>From real-time fall detection for elderly care to AI-powered games that generate unique experiences every session, I'm driven by the challenge of making complex technology accessible and meaningful.</p>
         <p>When I'm not training models or debugging pipelines, you'll find me streaming project builds on my YouTube channel, exploring Los Angeles with my camera, or getting lost in a good game.</p>
       </div>
